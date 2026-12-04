@@ -24,26 +24,23 @@
 
 ### 📊 GitHub Statistics
 <p align="center">
-  <img src="https://coolreadme.xyz/api/cinematic?user=Altair7Z&status=SHIPPING+CODE&focus=What+you+build" alt="GitHub Stats Card" width="48%" />
-  <img src="https://coolreadme.xyz/api/streak-card?user=Altair7Z&theme=spotify" alt="GitHub Streak" width="48%" />
+  <img src="https://coolreadme.xyz/api/cinematic?user=Altair7Z&status=SHIPPING+CODE&focus=What+you+build" alt="GitHub Stats Card" width="80%" />
 </p>
 
 ---
 
 ### 📱 Connect with Me
-<div align="center">
+<p align="center">
   <a href="https://linkedin.com/in/USERNAME-LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="LinkedIn" />
+    <img src="https://skillicons.dev/icons?i=linkedin" height="50" alt="LinkedIn" style="margin: 0 10px;" />
   </a>
-  &nbsp;&nbsp;
   <a href="mailto:EMAIL-KAMU@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Email" />
+    <img src="https://skillicons.dev/icons?i=gmail" height="50" alt="Email" style="margin: 0 10px;" />
   </a>
-  &nbsp;&nbsp;
   <a href="https://instagram.com/USERNAME-IG" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="40" alt="Instagram" />
+    <img src="https://skillicons.dev/icons?i=instagram" height="50" alt="Instagram" style="margin: 0 10px;" />
   </a>
-</div>
+</p>
 
 <br/>
 
