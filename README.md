@@ -24,7 +24,7 @@
 
 ### 📊 GitHub Statistics
 <p align="center">
-  <img src="https://coolreadme.xyz/api/cinematic?user=Altair7Z&status=SHIPPING+CODE&focus=What+you+build" alt="GitHub Stats Card" width="80%" />
+  <img src="https://coolreadme.xyz/api/stats?user=Altair7Z&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B0000&icon_color=8B0000&show_icons=true" alt="GitHub Stats" width="80%" />
 </p>
 
 ---
