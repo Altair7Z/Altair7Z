@@ -22,22 +22,15 @@
 
 ---
 
-### 📊 GitHub Statistics
-<p align="center">
-  <img src="https://coolreadme.xyz/api/stats?user=Altair7Z&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B0000&icon_color=8B0000&show_icons=true" alt="GitHub Stats" width="80%" />
-</p>
-
----
-
 ### 📱 Connect with Me
 <p align="center">
-  <a href="https://linkedin.com/in/USERNAME-LINKEDIN" target="_blank">
+  <a href="https://linkedin.com/in/faizalinnuha" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="50" alt="LinkedIn" style="margin: 0 10px;" />
   </a>
-  <a href="mailto:EMAIL-KAMU@gmail.com">
+  <a href="mailto:faizalinalin@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="50" alt="Email" style="margin: 0 10px;" />
   </a>
-  <a href="https://instagram.com/USERNAME-IG" target="_blank">
+  <a href="https://instagram.com/faizzz_a" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" height="50" alt="Instagram" style="margin: 0 10px;" />
   </a>
 </p>
